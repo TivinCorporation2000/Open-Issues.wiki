@@ -1,2 +1,2 @@
-# HOME
+# Home
 Here, you are free to submit issues and get help for free. For those of you who want to submit issues privately, please don't submit here because the issues you create will be seen by the public. Here you can also search for your current problem to be able to solve your problem quickly. Here, you are free to report bugs, provide input, request features, ask questions, etc.Welcome to the Open-Issues wiki!
